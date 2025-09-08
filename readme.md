@@ -3,7 +3,7 @@ This is an educational project to create  a server emulator for World of Warcraf
 
 ## Current Feature Status
 - [x] Login and character creation.
-- [x] Getting into the world. 
+- [x] Getting into the world.
 - [x] Movement
 - [ ] Equipment
 - [ ] Creatures
